@@ -1,6 +1,6 @@
 ## Changelog
 
-5.1.2
+5.1.2 - 2026-11-30
 - Security improvements
 
 5.1.1 - 2026-11-23
