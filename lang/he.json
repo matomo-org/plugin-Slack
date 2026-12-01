@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "מזהה ערוץ Slack",
+        "EncryptionFailed": "הצפנת פרטי הגישה ל-Slack נכשלה.",
+        "EncryptionKeyInvalid": "מפתח ההצפנה של Slack חסר או שאינו תקין.",
+        "EncryptionOpenSslRequired": "OpenSSL נדרש להצפנה או לפענוח של פרטי הגישה ל-Slack.",
+        "NoOauthTokenAdded": "יש להוסיף את אסימון ה-OAuth של Slack שלכם %1$sכאן%2$s.",
+        "OauthTokenRequiredErrorMessage": "כדי להפעיל את Slack, יש לספק את אסימון ה-OAuth של Slack בהגדרות כלליות &gt; Slack.",
+        "OauthTokenSettingDescription": "יש להזין את אסימון ה-OAuth שנוצר ב-Slack שלכם. %1$sמידע נוסף%2$s.",
+        "OauthTokenSettingTitle": "אסימון OAuth של Slack",
+        "PleaseFindYourReport": "הנה דוח %1$s שלכם עבור %2$s",
+        "SlackAlertContent": "ההתראה %1$s הופעלה עבור האתר %2$s מכיוון שהמדד %3$s בדוח %4$s %5$s.",
+        "SlackChannel": "ערוץ Slack",
+        "SlackChannelIdInvalidErrorMessage": "מזהה ערוץ Slack אינו תקין, מותרים רק ערכים אלפאנומריים.",
+        "SlackChannelIdRequiredErrorMessage": "מזהה ערוץ Slack אינו יכול להיות ריק.",
+        "SlackEnterYourSlackChannelIdHelpText": "יש להזין את מזהה ערוץ Slack שיקבל דוחות אלה. כדי למצוא את המזהה, יש לעבור ל-Slack ולפתוח את פרטי הערוץ &gt; לשונית מידע. %1$sמידע נוסף%2$s"
+    }
+}
