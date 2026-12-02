@@ -9,6 +9,7 @@
         "OauthTokenSettingDescription": "输入您在 Slack 中生成的 Slack OAuth 令牌。%1$s了解更多%2$s。",
         "OauthTokenSettingTitle": "Slack OAuth 令牌",
         "PleaseFindYourReport": "这是您 %2$s 的 %1$s 报告",
+        "SlackAlertContent": "由于网站 %2$s 的报表 %4$s 中的指标 %3$s %5$s，已触发 %1$s。",
         "SlackChannel": "Slack 频道",
         "SlackChannelIdInvalidErrorMessage": "Slack 频道 ID 无效，只允许使用字母和数字。",
         "SlackChannelIdRequiredErrorMessage": "Slack 频道 ID 不能为空。",
