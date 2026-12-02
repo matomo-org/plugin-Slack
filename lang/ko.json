@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Slack 채널 ID",
+        "EncryptionFailed": "Slack 자격 증명을 암호화하지 못했습니다.",
+        "EncryptionKeyInvalid": "Slack 암호화 키가 없거나 잘못되었습니다.",
+        "EncryptionOpenSslRequired": "Slack 자격 증명을 암호화하거나 복호화하려면 OpenSSL이 필요합니다.",
+        "NoOauthTokenAdded": "%1$s여기%2$s에서 Slack OAuth 토큰을 추가하세요.",
+        "OauthTokenRequiredErrorMessage": "Slack을 활성화하려면 일반 설정 → Slack에서 Slack OAuth 토큰을 입력하세요.",
+        "OauthTokenSettingDescription": "Slack에서 생성한 Slack OAuth 토큰을 입력하세요. %1$s자세히 알아보기%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth 토큰",
+        "PleaseFindYourReport": "%2$s에 대한 %1$s 보고서입니다",
+        "SlackAlertContent": "%2$s 웹사이트에서 %1$s 알림이 발생했습니다. 보고서: %4$s, 지표: %3$s, 상태: %5$s.",
+        "SlackChannel": "Slack 채널",
+        "SlackChannelIdInvalidErrorMessage": "Slack 채널 ID가 잘못되었습니다. 영숫자만 허용됩니다.",
+        "SlackChannelIdRequiredErrorMessage": "Slack 채널 ID는 비워 둘 수 없습니다.",
+        "SlackEnterYourSlackChannelIdHelpText": "이 보고서를 받을 채널의 Slack 채널 ID를 입력하세요. ID를 찾으려면 Slack에서 채널 세부 정보 → 정보(About) 탭을 여세요. %1$s자세히 알아보기%2$s"
+    }
+}
