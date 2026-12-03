@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID kênh Slack",
+        "EncryptionFailed": "Không thể mã hóa thông tin xác thực Slack.",
+        "EncryptionKeyInvalid": "Khóa mã hóa Slack bị thiếu hoặc không hợp lệ.",
+        "EncryptionOpenSslRequired": "Cần có OpenSSL để mã hóa hoặc giải mã thông tin xác thực Slack.",
+        "NoOauthTokenAdded": "Vui lòng thêm mã thông báo OAuth Slack %1$stại đây%2$s.",
+        "OauthTokenRequiredErrorMessage": "Để bật Slack, hãy cung cấp mã thông báo OAuth Slack trong Thiết lập chung &gt; Slack.",
+        "OauthTokenSettingDescription": "Nhập mã thông báo OAuth Slack được tạo từ Slack của bạn. %1$sTìm hiểu thêm%2$s.",
+        "OauthTokenSettingTitle": "Mã thông báo OAuth Slack",
+        "PleaseFindYourReport": "Đây là báo cáo %1$s của bạn cho %2$s",
+        "SlackAlertContent": "%1$s đã được kích hoạt cho trang web %2$s vì chỉ số %3$s trong báo cáo %4$s %5$s.",
+        "SlackChannel": "Kênh Slack",
+        "SlackChannelIdInvalidErrorMessage": "ID kênh Slack không hợp lệ, chỉ cho phép chữ và số.",
+        "SlackChannelIdRequiredErrorMessage": "ID kênh Slack không được để trống.",
+        "SlackEnterYourSlackChannelIdHelpText": "Nhập ID kênh Slack của kênh sẽ nhận các báo cáo này. Để tìm ID, hãy vào Slack và mở phần chi tiết kênh &gt; thẻ About. %1$sTìm hiểu thêm%2$s"
+    }
+}
