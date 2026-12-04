@@ -12,6 +12,7 @@
         "SlackAlertContent": "%1$s se ha activado para el sitio web %2$s porque la métrica %3$s del informe %4$s %5$s.",
         "SlackChannel": "Canal de Slack",
         "SlackChannelIdInvalidErrorMessage": "ID del canal de Slack no válido: solo se admiten valores alfanuméricos.",
-        "SlackChannelIdRequiredErrorMessage": "El ID del canal de Slack no puede estar vacío."
+        "SlackChannelIdRequiredErrorMessage": "El ID del canal de Slack no puede estar vacío.",
+        "SlackEnterYourSlackChannelIdHelpText": "Introduzca el ID del canal de Slack que recibirá estos informes. Para encontrar el ID, vaya a Slack, abra los detalles del canal y seleccione la pestaña Acerca de. %1$sMás información%2$s"
     }
 }
