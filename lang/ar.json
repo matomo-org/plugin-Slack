@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "معرّف قناة Slack",
+        "EncryptionFailed": "فشل تشفير بيانات اعتماد Slack.",
+        "EncryptionKeyInvalid": "مفتاح تشفير Slack مفقود أو غير صالح.",
+        "EncryptionOpenSslRequired": "يلزم OpenSSL لتشفير بيانات اعتماد Slack أو فك تشفيرها.",
+        "NoOauthTokenAdded": "يُرجى إضافة رمز OAuth الخاص بـ Slack %1$sهنا%2$s.",
+        "OauthTokenRequiredErrorMessage": "لتفعيل Slack، أدخل رمز OAuth الخاص بـ Slack في إعدادات عامة &gt; Slack.",
+        "OauthTokenSettingDescription": "أدخل رمز OAuth الخاص بـ Slack الذي تم توليده من Slack لديك. %1$sتعرّف على المزيد%2$s.",
+        "OauthTokenSettingTitle": "رمز OAuth الخاص بـ Slack",
+        "PleaseFindYourReport": "إليك تقريرك لـ %2$s (%1$s)",
+        "SlackAlertContent": "فُعّل %1$s للموقع %2$s لأن المقياس %3$s في التقرير %4$s %5$s.",
+        "SlackChannel": "قناة Slack",
+        "SlackChannelIdInvalidErrorMessage": "معرّف قناة Slack غير صالح، ولا يُسمح إلا بقيم أبجدية رقمية.",
+        "SlackChannelIdRequiredErrorMessage": "لا يمكن أن يكون معرّف قناة Slack فارغًا.",
+        "SlackEnterYourSlackChannelIdHelpText": "أدخل معرّف قناة Slack التي ستتلقّى هذه التقارير. للعثور على المعرّف، انتقل إلى Slack وافتح تفاصيل القناة &gt; علامة التبويب About. %1$sتعرّف على المزيد%2$s"
+    }
+}
