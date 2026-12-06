@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID ช่อง Slack",
+        "EncryptionFailed": "ไม่สามารถเข้ารหัสข้อมูลรับรอง Slack ได้",
+        "EncryptionKeyInvalid": "ไม่มีคีย์เข้ารหัส Slack หรือคีย์ไม่ถูกต้อง",
+        "EncryptionOpenSslRequired": "ต้องใช้ OpenSSL เพื่อเข้ารหัสหรือถอดรหัสข้อมูลรับรอง Slack",
+        "NoOauthTokenAdded": "โปรดเพิ่มโทเค็น Slack OAuth ของคุณ%1$sที่นี่%2$s",
+        "OauthTokenRequiredErrorMessage": "หากต้องการเปิดใช้งาน Slack ให้ระบุโทเค็น Slack OAuth ใน ตั้งค่าทั่วไป → Slack",
+        "OauthTokenSettingDescription": "ป้อนโทเค็น Slack OAuth ที่สร้างจาก Slack ของคุณ %1$sเรียนรู้เพิ่มเติม%2$s",
+        "OauthTokenSettingTitle": "โทเค็น Slack OAuth",
+        "PleaseFindYourReport": "นี่คือรายงาน %1$s สำหรับ %2$s ของคุณ",
+        "SlackAlertContent": "การแจ้งเตือน %1$s ถูกเรียกใช้สำหรับเว็บไซต์ %2$s เนื่องจากเมตริก %3$s ในรายงาน %4$s %5$s",
+        "SlackChannel": "ช่อง Slack",
+        "SlackChannelIdInvalidErrorMessage": "ID ช่อง Slack ไม่ถูกต้อง อนุญาตเฉพาะตัวอักษรและตัวเลขเท่านั้น",
+        "SlackChannelIdRequiredErrorMessage": "ID ช่อง Slack ต้องไม่ว่าง",
+        "SlackEnterYourSlackChannelIdHelpText": "ป้อน ID ช่อง Slack ของช่องที่จะรับรายงานเหล่านี้ หากต้องการค้นหา ID ให้ไปที่ Slack แล้วเปิดรายละเอียดช่อง → แท็บ About %1$sเรียนรู้เพิ่มเติม%2$s"
+    }
+}
