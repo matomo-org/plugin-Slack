@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Slacki kanali ID",
+        "EncryptionFailed": "Slacki autentimisandmete krüptimine ebaõnnestus.",
+        "EncryptionKeyInvalid": "Slacki krüptimisvõti puudub või on vigane.",
+        "EncryptionOpenSslRequired": "Slacki autentimisandmete krüptimiseks või dekrüptimiseks on vaja OpenSSL-i.",
+        "NoOauthTokenAdded": "Lisa oma Slacki OAuthi pääsutõend %1$ssiin%2$s.",
+        "OauthTokenRequiredErrorMessage": "Slacki lubamiseks sisesta oma Slacki OAuthi pääsutõend jaotises Põhiseaded &gt; Slack.",
+        "OauthTokenSettingDescription": "Sisesta Slackis loodud Slacki OAuthi pääsutõend. %1$sLisateave%2$s.",
+        "OauthTokenSettingTitle": "Slacki OAuthi pääsutõend",
+        "PleaseFindYourReport": "Siin on sinu aruanne „%2$s“ (%1$s)",
+        "SlackAlertContent": "Märguanne „%1$s“ käivitus veebilehe %2$s puhul, sest aruandes „%4$s“ näitaja „%3$s“ %5$s.",
+        "SlackChannel": "Slacki kanal",
+        "SlackChannelIdInvalidErrorMessage": "Vigane Slacki kanali ID. Lubatud on ainult tähed ja numbrid.",
+        "SlackChannelIdRequiredErrorMessage": "Slacki kanali ID ei tohi olla tühi.",
+        "SlackEnterYourSlackChannelIdHelpText": "Sisesta selle Slacki kanali ID, kuhu need aruanded saadetakse. ID leidmiseks ava Slackis kanali üksikasjad &gt; vahekaart About. %1$sLisateave%2$s"
+    }
+}
