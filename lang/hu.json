@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Slack-csatorna azonosítója",
+        "EncryptionFailed": "Nem sikerült titkosítani a Slack hitelesítő adatát.",
+        "EncryptionKeyInvalid": "A Slack titkosítási kulcsa hiányzik vagy érvénytelen.",
+        "EncryptionOpenSslRequired": "A Slack hitelesítő adatainak titkosításához és visszafejtéséhez OpenSSL szükséges.",
+        "NoOauthTokenAdded": "Adja meg %1$sitt%2$s a Slack OAuth-tokenjét.",
+        "OauthTokenRequiredErrorMessage": "A Slack engedélyezéséhez adja meg a Slack OAuth-tokenjét az Alapbeállítások &gt; Slack részben.",
+        "OauthTokenSettingDescription": "Adja meg a Slackben létrehozott OAuth-tokenjét. %1$sTovábbi információ%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth-token",
+        "PleaseFindYourReport": "Íme a(z) %1$s jelentése a következőhöz: %2$s",
+        "SlackAlertContent": "A(z) %1$s riasztás aktiválódott a(z) %2$s webhelyhez, mert a(z) %4$s jelentés %3$s mutatója %5$s.",
+        "SlackChannel": "Slack-csatorna",
+        "SlackChannelIdInvalidErrorMessage": "Érvénytelen Slack-csatorna-azonosító. Csak alfanumerikus értékek engedélyezettek.",
+        "SlackChannelIdRequiredErrorMessage": "A Slack-csatorna azonosítója nem lehet üres.",
+        "SlackEnterYourSlackChannelIdHelpText": "Adja meg annak a Slack-csatornának az azonosítóját, amely fogadni fogja ezeket a jelentéseket. Az azonosító megkereséséhez nyissa meg a Slackben a csatorna adatait, majd a Névjegy lapot. %1$sTovábbi információ%2$s"
+    }
+}
