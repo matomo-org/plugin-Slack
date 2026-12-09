@@ -1,6 +1,9 @@
 {
     "Slack": {
         "ChannelId": "ID Kanal Slack",
+        "EncryptionFailed": "Gagal mengenkripsi kredensial Slack.",
+        "EncryptionKeyInvalid": "Kunci enkripsi Slack tidak ada atau tidak valid.",
+        "EncryptionOpenSslRequired": "OpenSSL diperlukan untuk mengenkripsi atau mendekripsi kredensial Slack.",
         "NoOauthTokenAdded": "Harap tambahkan Token OAuth Slack Anda %1$sdi sini%2$s.",
         "OauthTokenRequiredErrorMessage": "Untuk mengaktifkan Slack, berikan Token OAuth Slack Anda di Pengaturan Umum &gt; Slack.",
         "OauthTokenSettingDescription": "Masukkan Token OAuth Slack Anda yang dibuat dari Slack Anda. %1$sPelajari lebih lanjut%2$s.",
