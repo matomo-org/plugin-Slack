@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID tal-Kanal Slack",
+        "EncryptionFailed": "Ma rnexxiex il-kriptaġġ tal-kredenzjali ta' Slack.",
+        "EncryptionKeyInvalid": "Iċ-ċavetta tal-kriptaġġ ta' Slack hija nieqsa jew invalida.",
+        "EncryptionOpenSslRequired": "OpenSSL huwa meħtieġ biex jiġu kriptati jew dekriptati l-kredenzjali ta' Slack.",
+        "NoOauthTokenAdded": "Jekk jogħġbok żid it-Token OAuth ta' Slack tiegħek %1$shawn%2$s.",
+        "OauthTokenRequiredErrorMessage": "Biex tattiva Slack, ipprovdi t-Token OAuth ta' Slack tiegħek f'Issettjar ġenerali &gt; Slack.",
+        "OauthTokenSettingDescription": "Daħħal it-Token OAuth ta' Slack tiegħek iġġenerat minn Slack. %1$sItgħallem aktar%2$s.",
+        "OauthTokenSettingTitle": "Token OAuth ta' Slack",
+        "PleaseFindYourReport": "Hawn hu r-rapport %1$s tiegħek għal %2$s",
+        "SlackAlertContent": "%1$s ġie attivat għas-sit web %2$s peress li l-metrika %3$s fir-rapport %4$s %5$s.",
+        "SlackChannel": "Kanal Slack",
+        "SlackChannelIdInvalidErrorMessage": "ID tal-Kanal Slack invalidu, huma permessi biss valuri alfanumeriċi.",
+        "SlackChannelIdRequiredErrorMessage": "L-ID tal-Kanal Slack ma jistax ikun vojt.",
+        "SlackEnterYourSlackChannelIdHelpText": "Daħħal l-ID tal-Kanal Slack tal-kanal li se jirċievi dawn ir-rapporti. Biex issib l-ID, mur fuq Slack u iftaħ id-dettalji tal-kanal &gt; it-tab About. %1$sItgħallem aktar%2$s"
+    }
+}
