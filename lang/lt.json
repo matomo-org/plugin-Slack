@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Slack kanalo ID",
+        "EncryptionFailed": "Nepavyko užšifruoti Slack prisijungimo duomenų.",
+        "EncryptionKeyInvalid": "Slack šifravimo rakto nėra arba jis netinkamas.",
+        "EncryptionOpenSslRequired": "Slack prisijungimo duomenims užšifruoti arba iššifruoti reikalingas OpenSSL.",
+        "NoOauthTokenAdded": "Pridėkite savo Slack OAuth prieigos raktą %1$sčia%2$s.",
+        "OauthTokenRequiredErrorMessage": "Norėdami įjungti Slack, pateikite Slack OAuth prieigos raktą skiltyje Bendrieji nustatymai &gt; Slack.",
+        "OauthTokenSettingDescription": "Įveskite Slack sugeneruotą Slack OAuth prieigos raktą. %1$sSužinoti daugiau%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth prieigos raktas",
+        "PleaseFindYourReport": "Štai jūsų ataskaita (%1$s), skirta %2$s",
+        "SlackAlertContent": "Įspėjimas %1$s suaktyvintas svetainei %2$s, nes ataskaitos %4$s metrika %3$s %5$s.",
+        "SlackChannel": "Slack kanalas",
+        "SlackChannelIdInvalidErrorMessage": "Netinkamas Slack kanalo ID. Leidžiamos tik raidės ir skaitmenys.",
+        "SlackChannelIdRequiredErrorMessage": "Slack kanalo ID negali būti tuščias.",
+        "SlackEnterYourSlackChannelIdHelpText": "Įveskite Slack kanalo, kuris gaus šias ataskaitas, ID. Norėdami rasti ID, atverkite Slack, tada kanalo informaciją ir kortelę „About“. %1$sSužinoti daugiau%2$s"
+    }
+}
