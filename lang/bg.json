@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Идентификатор на канала в Slack",
+        "EncryptionFailed": "Неуспешно шифроване на удостоверителните данни за Slack.",
+        "EncryptionKeyInvalid": "Ключът за шифроване на Slack липсва или е невалиден.",
+        "EncryptionOpenSslRequired": "За шифроване или дешифроване на удостоверителните данни за Slack е необходим OpenSSL.",
+        "NoOauthTokenAdded": "Добавете своя OAuth токен за Slack %1$sтук%2$s.",
+        "OauthTokenRequiredErrorMessage": "За да активирате Slack, въведете своя OAuth токен за Slack в Основни настройки &gt; Slack.",
+        "OauthTokenSettingDescription": "Въведете своя OAuth токен за Slack, генериран в Slack. %1$sНаучете повече%2$s.",
+        "OauthTokenSettingTitle": "OAuth токен за Slack",
+        "PleaseFindYourReport": "Ето Вашия доклад %1$s за %2$s",
+        "SlackAlertContent": "Известието %1$s беше задействано за сайта %2$s, тъй като метриката %3$s в доклада %4$s %5$s.",
+        "SlackChannel": "Канал в Slack",
+        "SlackChannelIdInvalidErrorMessage": "Невалиден идентификатор на канал в Slack, разрешени са само буквено-цифрови стойности.",
+        "SlackChannelIdRequiredErrorMessage": "Идентификаторът на канала в Slack не може да бъде празен.",
+        "SlackEnterYourSlackChannelIdHelpText": "Въведете идентификатора на канала в Slack, който ще получава тези доклади. За да намерите идентификатора, отворете Slack и отидете в подробностите за канала &gt; раздел About. %1$sНаучете повече%2$s"
+    }
+}
