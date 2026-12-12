@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Slack kanāla ID",
+        "EncryptionFailed": "Neizdevās šifrēt Slack akreditācijas datus.",
+        "EncryptionKeyInvalid": "Slack šifrēšanas atslēga nav pieejama vai nav derīga.",
+        "EncryptionOpenSslRequired": "Slack akreditācijas datu šifrēšanai vai atšifrēšanai nepieciešams OpenSSL.",
+        "NoOauthTokenAdded": "Pievienojiet savu Slack OAuth žetonu %1$sšeit%2$s.",
+        "OauthTokenRequiredErrorMessage": "Lai iespējotu Slack, norādiet savu Slack OAuth žetonu sadaļā Vispārīgie iestatījumi &gt; Slack.",
+        "OauthTokenSettingDescription": "Ievadiet savā Slack ģenerēto Slack OAuth žetonu. %1$sUzzināt vairāk%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth žetons",
+        "PleaseFindYourReport": "Šeit ir jūsu %1$s ziņojums par %2$s",
+        "SlackAlertContent": "%1$s ir aktivizēts vietnei %2$s, jo rādītājs %3$s ziņojumā %4$s %5$s.",
+        "SlackChannel": "Slack kanāls",
+        "SlackChannelIdInvalidErrorMessage": "Nederīgs Slack kanāla ID; atļauti tikai burti un cipari.",
+        "SlackChannelIdRequiredErrorMessage": "Slack kanāla ID nedrīkst būt tukšs.",
+        "SlackEnterYourSlackChannelIdHelpText": "Ievadiet tā Slack kanāla ID, kurš saņems šos ziņojumus. Lai atrastu ID, atveriet Slack kanāla informāciju &gt; cilni Par. %1$sUzzināt vairāk%2$s"
+    }
+}
