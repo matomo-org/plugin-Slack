@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID kanału Slack",
+        "EncryptionFailed": "Nie udało się zaszyfrować danych uwierzytelniających Slack.",
+        "EncryptionKeyInvalid": "Brak klucza szyfrowania Slack lub jest on nieprawidłowy.",
+        "EncryptionOpenSslRequired": "Do szyfrowania lub odszyfrowywania danych uwierzytelniających Slack wymagane jest OpenSSL.",
+        "NoOauthTokenAdded": "Dodaj swój token OAuth Slack %1$stutaj%2$s.",
+        "OauthTokenRequiredErrorMessage": "Aby włączyć Slack, podaj token OAuth Slack w sekcji Ogólne ustawienia &gt; Slack.",
+        "OauthTokenSettingDescription": "Wprowadź token OAuth Slack wygenerowany w Slack. %1$sDowiedz się więcej%2$s.",
+        "OauthTokenSettingTitle": "Token OAuth Slack",
+        "PleaseFindYourReport": "Oto Twój raport %1$s za %2$s",
+        "SlackAlertContent": "Wyzwolono alarm %1$s dla serwisu %2$s, ponieważ wskaźnik %3$s w raporcie %4$s %5$s.",
+        "SlackChannel": "Kanał Slack",
+        "SlackChannelIdInvalidErrorMessage": "Nieprawidłowe ID kanału Slack. Dozwolone są wyłącznie znaki alfanumeryczne.",
+        "SlackChannelIdRequiredErrorMessage": "ID kanału Slack nie może być puste.",
+        "SlackEnterYourSlackChannelIdHelpText": "Wprowadź ID kanału Slack, na który mają trafiać te raporty. Aby znaleźć ID, otwórz Slack i przejdź do szczegółów kanału &gt; karty About. %1$sDowiedz się więcej%2$s"
+    }
+}
