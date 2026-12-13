@@ -1,5 +1,18 @@
 {
     "Slack": {
-        "ChannelId": "Slack-kanalens ID"
+        "ChannelId": "Slack-kanalens ID",
+        "EncryptionFailed": "Det gick inte att kryptera Slack-inloggningsuppgiften.",
+        "EncryptionKeyInvalid": "Krypteringsnyckeln för Slack saknas eller är ogiltig.",
+        "EncryptionOpenSslRequired": "OpenSSL krävs för att kryptera eller dekryptera inloggningsuppgifter för Slack.",
+        "NoOauthTokenAdded": "Lägg till din Slack OAuth-token %1$shär%2$s.",
+        "OauthTokenRequiredErrorMessage": "Om du vill aktivera Slack anger du din Slack OAuth-token under Allmänna inställningar &gt; Slack.",
+        "OauthTokenSettingDescription": "Ange din Slack OAuth-token som du har genererat i Slack. %1$sLäs mer%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth-token",
+        "PleaseFindYourReport": "Här är din rapport (%1$s) för %2$s",
+        "SlackAlertContent": "%1$s har triggats för webbplatsen %2$s eftersom mätvärdet %3$s i rapporten %4$s %5$s.",
+        "SlackChannel": "Slack-kanal",
+        "SlackChannelIdInvalidErrorMessage": "Ogiltigt ID för Slack-kanal, endast alfanumeriska värden är tillåtna.",
+        "SlackChannelIdRequiredErrorMessage": "Slack-kanalens ID får inte vara tomt.",
+        "SlackEnterYourSlackChannelIdHelpText": "Ange ID för den Slack-kanal som ska ta emot de här rapporterna. Du hittar ID:t genom att öppna kanalinformationen i Slack &gt; fliken Om. %1$sLäs mer%2$s"
     }
 }
