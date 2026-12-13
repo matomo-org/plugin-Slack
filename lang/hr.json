@@ -1,5 +1,18 @@
 {
     "Slack": {
-        "SlackAlertContent": "%1$s je aktiviran za web-stranicu %2$s kao mjerni podatak %3$s u izvještaju %4$s %5$s."
+        "ChannelId": "ID Slack kanala",
+        "EncryptionFailed": "Šifriranje vjerodajnice za Slack nije uspjelo.",
+        "EncryptionKeyInvalid": "Ključ za šifriranje za Slack nedostaje ili nije valjan.",
+        "EncryptionOpenSslRequired": "Za šifriranje ili dešifriranje vjerodajnica za Slack potreban je OpenSSL.",
+        "NoOauthTokenAdded": "Dodajte svoj Slack OAuth token %1$sovdje%2$s.",
+        "OauthTokenRequiredErrorMessage": "Da biste omogućili Slack, unesite svoj Slack OAuth token u Opće postavke → Slack.",
+        "OauthTokenSettingDescription": "Unesite OAuth token generiran u Slacku. %1$sSaznajte više%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth token",
+        "PleaseFindYourReport": "Evo vašeg izvještaja %1$s za %2$s",
+        "SlackAlertContent": "%1$s je aktiviran za web-stranicu %2$s kao mjerni podatak %3$s u izvještaju %4$s %5$s.",
+        "SlackChannel": "Slack kanal",
+        "SlackChannelIdInvalidErrorMessage": "Nevaljan ID Slack kanala. Dopuštene su samo alfanumeričke vrijednosti.",
+        "SlackChannelIdRequiredErrorMessage": "ID Slack kanala ne smije biti prazan.",
+        "SlackEnterYourSlackChannelIdHelpText": "Unesite ID Slack kanala koji će primati ove izvještaje. Da biste pronašli ID, otvorite Slack, zatim pojedinosti kanala → karticu About. %1$sSaznajte više%2$s"
     }
 }
