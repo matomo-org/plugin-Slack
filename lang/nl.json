@@ -1,5 +1,18 @@
 {
     "Slack": {
-        "NoOauthTokenAdded": "Voeg uw Slack OAuth Token %1$shier%2$s toe."
+        "ChannelId": "Slack-kanaal-ID",
+        "EncryptionFailed": "Het versleutelen van de Slack-inloggegevens is mislukt.",
+        "EncryptionKeyInvalid": "De Slack-versleutelingssleutel ontbreekt of is ongeldig.",
+        "EncryptionOpenSslRequired": "OpenSSL is vereist om Slack-inloggegevens te versleutelen of te ontsleutelen.",
+        "NoOauthTokenAdded": "Voeg uw Slack OAuth Token %1$shier%2$s toe.",
+        "OauthTokenRequiredErrorMessage": "Om Slack in te schakelen, geeft u uw Slack OAuth Token op in Algemene instellingen &gt; Slack.",
+        "OauthTokenSettingDescription": "Voer uw Slack OAuth Token in dat u in Slack hebt gegenereerd. %1$sLees meer%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth Token",
+        "PleaseFindYourReport": "Hier is uw %1$s rapport voor %2$s",
+        "SlackAlertContent": "%1$s is geactiveerd voor website %2$s, aangezien de statistiek %3$s in rapport %4$s %5$s.",
+        "SlackChannel": "Slack-kanaal",
+        "SlackChannelIdInvalidErrorMessage": "Ongeldige Slack-kanaal-ID, alleen alfanumerieke waarden zijn toegestaan.",
+        "SlackChannelIdRequiredErrorMessage": "Slack-kanaal-ID mag niet leeg zijn.",
+        "SlackEnterYourSlackChannelIdHelpText": "Voer de Slack-kanaal-ID in van het kanaal dat deze rapporten moet ontvangen. Om de ID te vinden, gaat u in Slack naar de kanaaldetails &gt; het tabblad About. %1$sLees meer%2$s"
     }
 }
