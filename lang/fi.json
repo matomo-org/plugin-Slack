@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Slack-kanavan ID",
+        "EncryptionFailed": "Slack-tunnistetiedon salaaminen epäonnistui.",
+        "EncryptionKeyInvalid": "Slackin salausavain puuttuu tai on virheellinen.",
+        "EncryptionOpenSslRequired": "Slack-tunnistetietojen salaamiseen ja salauksen purkamiseen tarvitaan OpenSSL.",
+        "NoOauthTokenAdded": "Lisää Slack OAuth -polettisi %1$stäällä%2$s.",
+        "OauthTokenRequiredErrorMessage": "Jos haluat ottaa Slackin käyttöön, anna Slack OAuth -polettisi kohdassa Yleiset asetukset &gt; Slack.",
+        "OauthTokenSettingDescription": "Anna Slackissa luotu Slack OAuth -polettisi. %1$sLue lisää%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth -poletti",
+        "PleaseFindYourReport": "Tässä on raporttisi %2$s (%1$s)",
+        "SlackAlertContent": "Hälytys %1$s laukesi sivustolla %2$s, koska raportin %4$s mittari %3$s %5$s.",
+        "SlackChannel": "Slack-kanava",
+        "SlackChannelIdInvalidErrorMessage": "Virheellinen Slack-kanavan ID. Vain aakkosnumeeriset arvot ovat sallittuja.",
+        "SlackChannelIdRequiredErrorMessage": "Slack-kanavan ID ei voi olla tyhjä.",
+        "SlackEnterYourSlackChannelIdHelpText": "Anna sen kanavan Slack-kanavan ID, joka vastaanottaa nämä raportit. Löydät ID:n avaamalla Slackissa kanavan tiedot (channel details) ja välilehden About. %1$sLue lisää%2$s"
+    }
+}
