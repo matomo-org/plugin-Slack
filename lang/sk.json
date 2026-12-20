@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID kanála Slack",
+        "EncryptionFailed": "Nepodarilo sa zašifrovať prihlasovacie údaje pre Slack.",
+        "EncryptionKeyInvalid": "Šifrovací kľúč pre Slack chýba alebo je neplatný.",
+        "EncryptionOpenSslRequired": "Na šifrovanie alebo dešifrovanie prihlasovacích údajov pre Slack sa vyžaduje OpenSSL.",
+        "NoOauthTokenAdded": "Pridajte svoj token OAuth pre Slack %1$stu%2$s.",
+        "OauthTokenRequiredErrorMessage": "Ak chcete zapnúť Slack, zadajte svoj token OAuth pre Slack v časti Všeobecné nastavenie → Slack.",
+        "OauthTokenSettingDescription": "Zadajte token OAuth pre Slack vygenerovaný vo vašom priestore Slack. %1$sViac informácií%2$s.",
+        "OauthTokenSettingTitle": "Token OAuth pre Slack",
+        "PleaseFindYourReport": "Tu je váš report %1$s pre %2$s",
+        "SlackAlertContent": "Upozornenie %1$s sa spustilo pre web %2$s, pretože metrika %3$s v reporte %4$s %5$s.",
+        "SlackChannel": "Kanál Slack",
+        "SlackChannelIdInvalidErrorMessage": "Neplatné ID kanála Slack. Povolené sú iba alfanumerické hodnoty.",
+        "SlackChannelIdRequiredErrorMessage": "ID kanála Slack nesmie byť prázdne.",
+        "SlackEnterYourSlackChannelIdHelpText": "Zadajte ID kanála Slack, do ktorého sa budú odosielať tieto reporty. ID nájdete v Slacku po otvorení podrobností kanála na karte About. %1$sViac informácií%2$s"
+    }
+}

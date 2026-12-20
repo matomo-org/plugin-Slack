@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Идентификатор канала Slack",
+        "EncryptionFailed": "Не удалось зашифровать учётные данные Slack.",
+        "EncryptionKeyInvalid": "Ключ шифрования Slack отсутствует или некорректен.",
+        "EncryptionOpenSslRequired": "Для шифрования или расшифровки учётных данных Slack требуется OpenSSL.",
+        "NoOauthTokenAdded": "Добавьте токен OAuth Slack %1$sздесь%2$s.",
+        "OauthTokenRequiredErrorMessage": "Чтобы включить Slack, укажите токен OAuth Slack в разделе «Общие настройки &gt; Slack».",
+        "OauthTokenSettingDescription": "Введите токен OAuth, созданный в Slack. %1$sПодробнее%2$s.",
+        "OauthTokenSettingTitle": "Токен OAuth Slack",
+        "PleaseFindYourReport": "Ваш отчёт %1$s за %2$s",
+        "SlackAlertContent": "Оповещение %1$s сработало для сайта %2$s, поскольку показатель %3$s в отчёте %4$s %5$s.",
+        "SlackChannel": "Канал Slack",
+        "SlackChannelIdInvalidErrorMessage": "Некорректный идентификатор канала Slack: разрешены только буквы и цифры.",
+        "SlackChannelIdRequiredErrorMessage": "Идентификатор канала Slack не может быть пустым.",
+        "SlackEnterYourSlackChannelIdHelpText": "Введите идентификатор канала Slack, который будет получать отчёты. Чтобы найти его, откройте в Slack сведения о канале &gt; вкладку About. %1$sПодробнее%2$s"
+    }
+}

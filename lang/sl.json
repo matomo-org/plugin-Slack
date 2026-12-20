@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID kanala Slack",
+        "EncryptionFailed": "Poverilnice Slack ni bilo mogoče šifrirati.",
+        "EncryptionKeyInvalid": "Šifrirni ključ Slack manjka ali ni veljaven.",
+        "EncryptionOpenSslRequired": "Za šifriranje ali dešifriranje poverilnic Slack je potreben OpenSSL.",
+        "NoOauthTokenAdded": "%1$sTukaj%2$s dodajte svoj žeton OAuth za Slack.",
+        "OauthTokenRequiredErrorMessage": "Če želite omogočiti Slack, v razdelku Splošne nastavitve &gt; Slack vnesite svoj žeton OAuth za Slack.",
+        "OauthTokenSettingDescription": "Vnesite žeton OAuth, ustvarjen v vašem Slacku. %1$sVeč informacij%2$s.",
+        "OauthTokenSettingTitle": "Žeton OAuth za Slack",
+        "PleaseFindYourReport": "Tukaj je vaše poročilo %1$s za %2$s",
+        "SlackAlertContent": "Za spletno mesto %2$s se je sprožilo opozorilo %1$s, ker metrika %3$s v poročilu %4$s %5$s.",
+        "SlackChannel": "Kanal Slack",
+        "SlackChannelIdInvalidErrorMessage": "ID kanala Slack ni veljaven. Dovoljene so samo črke in številke.",
+        "SlackChannelIdRequiredErrorMessage": "ID kanala Slack ne sme biti prazen.",
+        "SlackEnterYourSlackChannelIdHelpText": "Vnesite ID kanala Slack, ki bo prejemal ta poročila. ID najdete tako, da v Slacku odprete podrobnosti kanala &gt; zavihek About. %1$sVeč informacij%2$s"
+    }
+}
