@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "Auðkenni Slack rásar",
+        "EncryptionFailed": "Ekki tókst að dulkóða Slack auðkennisupplýsingarnar.",
+        "EncryptionKeyInvalid": "Dulkóðunarlykil fyrir Slack vantar eða hann er ógildur.",
+        "EncryptionOpenSslRequired": "OpenSSL er nauðsynlegt til að dulkóða eða afkóða Slack auðkennisupplýsingar.",
+        "NoOauthTokenAdded": "Bættu Slack OAuth tákninu þínu við %1$shér%2$s.",
+        "OauthTokenRequiredErrorMessage": "Til að virkja Slack skaltu slá inn Slack OAuth táknið þitt í Almennar stillingar &gt; Slack.",
+        "OauthTokenSettingDescription": "Sláðu inn Slack OAuth táknið sem þú bjóst til í Slack. %1$sFrekari upplýsingar%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth tákn",
+        "PleaseFindYourReport": "Hér er skýrslan þín (%1$s) fyrir %2$s",
+        "SlackAlertContent": "Viðvörunin %1$s var virkjuð fyrir vefinn %2$s þar sem mælikvarðinn %3$s í skýrslunni %4$s %5$s.",
+        "SlackChannel": "Slack rás",
+        "SlackChannelIdInvalidErrorMessage": "Ógilt auðkenni Slack rásar, aðeins bókstafir og tölustafir eru leyfðir.",
+        "SlackChannelIdRequiredErrorMessage": "Auðkenni Slack rásar má ekki vera tómt.",
+        "SlackEnterYourSlackChannelIdHelpText": "Sláðu inn auðkenni Slack rásarinnar sem á að fá þessar skýrslur. Til að finna auðkennið skaltu opna Slack og fara í upplýsingar um rásina &gt; flipann About. %1$sFrekari upplýsingar%2$s"
+    }
+}
