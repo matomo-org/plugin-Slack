@@ -1,1 +1,18 @@
-{}
+{
+    "Slack": {
+        "ChannelId": "ID da canle de Slack",
+        "EncryptionFailed": "Non se puido cifrar a credencial de Slack.",
+        "EncryptionKeyInvalid": "Falta a clave de cifrado de Slack ou non é válida.",
+        "EncryptionOpenSslRequired": "Requírese OpenSSL para cifrar ou descifrar as credenciais de Slack.",
+        "NoOauthTokenAdded": "Engada o seu token OAuth de Slack %1$saquí%2$s.",
+        "OauthTokenRequiredErrorMessage": "Para activar Slack, indique o seu token OAuth de Slack en Configuración xeral &gt; Slack.",
+        "OauthTokenSettingDescription": "Introduza o seu token OAuth de Slack xerado desde o seu Slack. %1$sMáis información%2$s.",
+        "OauthTokenSettingTitle": "Token OAuth de Slack",
+        "PleaseFindYourReport": "Aquí ten o seu informe %1$s de %2$s",
+        "SlackAlertContent": "A alerta %1$s activouse para o sitio web %2$s porque a métrica %3$s do informe %4$s %5$s.",
+        "SlackChannel": "Canle de Slack",
+        "SlackChannelIdInvalidErrorMessage": "O ID da canle de Slack non é válido; só se permiten valores alfanuméricos.",
+        "SlackChannelIdRequiredErrorMessage": "O ID da canle de Slack non pode estar baleiro.",
+        "SlackEnterYourSlackChannelIdHelpText": "Introduza o ID da canle de Slack que recibirá estes informes. Para atopar o ID, vaia a Slack e abra os detalles da canle &gt; lapela About. %1$sMáis información%2$s"
+    }
+}

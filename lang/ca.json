@@ -1,6 +1,9 @@
 {
     "Slack": {
         "ChannelId": "ID del canal de Slack",
+        "EncryptionFailed": "No s'ha pogut xifrar la credencial de Slack.",
+        "EncryptionKeyInvalid": "La clau de xifratge de Slack falta o no és vàlida.",
+        "EncryptionOpenSslRequired": "Cal OpenSSL per xifrar o desxifrar les credencials de Slack.",
         "NoOauthTokenAdded": "Si us plau, afegiu el vostre token OAuth de Slack %1$saquí%2$s.",
         "OauthTokenRequiredErrorMessage": "Per activar Slack, proporciona el teu token OAuth de Slack a Configuració general &gt; Slack.",
         "OauthTokenSettingDescription": "Introdueix el teu token OAuth de Slack generat des del teu Slack. %1$sMés informació%2$s.",

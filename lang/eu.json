@@ -1,5 +1,18 @@
 {
     "Slack": {
-        "ChannelId": "Slack kanalaren ID-a"
+        "ChannelId": "Slack kanalaren ID-a",
+        "EncryptionFailed": "Ezin izan da Slack kredentziala enkriptatu.",
+        "EncryptionKeyInvalid": "Slack enkriptatze-gakoa falta da edo baliogabea da.",
+        "EncryptionOpenSslRequired": "OpenSSL behar da Slack kredentzialak enkriptatzeko edo desenkriptatzeko.",
+        "NoOauthTokenAdded": "Gehitu zure Slack OAuth tokena %1$shemen%2$s.",
+        "OauthTokenRequiredErrorMessage": "Slack gaitzeko, eman zure Slack OAuth tokena hemen: Ezarpen orokorrak &gt; Slack.",
+        "OauthTokenSettingDescription": "Sartu zure Slack-ek sortutako OAuth tokena. %1$sIkasi gehiago%2$s.",
+        "OauthTokenSettingTitle": "Slack OAuth tokena",
+        "PleaseFindYourReport": "Hona hemen zure %1$s txostena honetarako: %2$s",
+        "SlackAlertContent": "%1$s abiarazi da %2$s webgunean, %4$s txosteneko %3$s metrikak baldintza hau bete duelako: %5$s.",
+        "SlackChannel": "Slack kanala",
+        "SlackChannelIdInvalidErrorMessage": "Slack kanalaren IDa baliogabea da; balio alfanumerikoak soilik onartzen dira.",
+        "SlackChannelIdRequiredErrorMessage": "Slack kanalaren IDa ezin da hutsik egon.",
+        "SlackEnterYourSlackChannelIdHelpText": "Sartu txosten hauek jasoko dituen Slack kanalaren IDa. IDa aurkitzeko, joan Slack-era eta ireki kanalaren xehetasunak &gt; About fitxa. %1$sIkasi gehiago%2$s"
     }
 }
